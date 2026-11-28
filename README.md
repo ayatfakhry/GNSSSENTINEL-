@@ -169,17 +169,3 @@ synthetic noiseless-recovery tests for the WLS solver (recovers exact
 position and per-system clock offsets to numerical precision), RAIM
 fault-injection/exclusion tests, and HPL sanity checks (positive/finite,
 grows with worse geometry).
-
-## Master's-application framing note
-
-This project is deliberately built as classical GNSS engineering (orbital
-mechanics, weighted least squares, hypothesis testing) with a lighter,
-honestly-evaluated ML layer on top — not an "AI wrapper." If asked in an
-interview: the mathematics in `keplerian.py`, `glonass.py`, `positioning.py`,
-and `raim.py` is standard estimation theory, implemented and debugged by
-hand against real data; Claude was used as an AI pair-programmer throughout
-(writing code from specified requirements, which this author then ran,
-tested against real ground truth, and directed the debugging of — including
-finding both bugs above by designing the self-consistency checks that
-caught them). That's a legitimate, disclosable way to describe the
-development process.
